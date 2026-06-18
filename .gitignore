@@ -1,0 +1,15 @@
+node_modules/
+tmp/
+backups/
+runs/
+
+# Local third-party raw data. Recreate it with npm run setup; do not commit it.
+raw/
+
+# Generated runtime indexes and caches. Rebuild them locally from raw sources.
+data/**
+!data/
+!data/dictionaries/
+!data/dictionaries/*.manual.jsonl
+!data/grammar-index/
+!data/grammar-index/*.manual.jsonl

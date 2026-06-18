@@ -1,0 +1,55 @@
+{
+  "name": "serbian-russian-anki-card-generator",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "setup": "npm install && node scripts/bootstrap-data.ts --yes",
+    "bootstrap:data": "node scripts/bootstrap-data.ts --yes",
+    "bootstrap:data:dry-run": "node scripts/bootstrap-data.ts --dry-run",
+    "clean:local": "node scripts/clean-local-state.ts --yes",
+    "clean:local:dry-run": "node scripts/clean-local-state.ts --dry-run",
+    "reset:local": "node scripts/clean-local-state.ts --yes --include-node-modules",
+    "generate": "node scripts/run-deck-pipeline.ts",
+    "extract:srwiktionary": "node scripts/setup/extract-srwiktionary-pages.ts",
+    "extract:srwiktionary-lemmas": "node scripts/setup/extract-srwiktionary-lemmas.ts",
+    "merge:srwiktionary-lemmas": "node scripts/setup/merge-srwiktionary-lemmas.ts",
+    "prepare:leipzig-corpus": "node scripts/setup/prepare-leipzig-corpus-index.ts",
+    "prepare:grammar-index": "node scripts/setup/prepare-grammar-index.ts",
+    "prepare:noun-animacy-index": "node scripts/setup/prepare-noun-animacy-index.ts",
+    "prepare:noun-paradigm-index": "node scripts/setup/prepare-noun-paradigm-index.ts",
+    "audit:noun-paradigms": "node scripts/setup/audit-noun-paradigms.ts",
+    "prepare:russian-lexicon": "node scripts/setup/prepare-russian-lexicon.ts",
+    "prepare:sr-ru-lexicon": "node scripts/setup/prepare-panlex-sr-ru-lexicon.ts",
+    "prepare:dangerous-word-review": "node scripts/setup/prepare-dangerous-word-review.ts",
+    "apply:dangerous-word-review": "node scripts/setup/apply-dangerous-word-review.ts",
+    "build:dangerous-word-candidates": "node scripts/setup/build-dangerous-word-candidates.ts",
+    "link:corpus-lemmas": "node scripts/setup/link-corpus-forms-to-lemmas.ts",
+    "prepare:semantic-request": "node scripts/pipeline/prepare-semantic-request.ts",
+    "select:words": "node scripts/pipeline/select-words.ts",
+    "select:usage-examples": "node scripts/pipeline/select-usage-examples.ts",
+    "semantic-fit:usage-examples": "node scripts/pipeline/semantic-fit-usage-examples.ts",
+    "detect:dangerous-words": "node scripts/pipeline/detect-dangerous-words.ts",
+    "draft:cards": "node scripts/pipeline/draft-cards.ts",
+    "validate:cards": "node scripts/pipeline/validate-cards.ts",
+    "correct:cards": "node scripts/pipeline/correct-cards.ts",
+    "run:correction-batches": "node scripts/pipeline/run-correction-batches.ts",
+    "accent:cards": "node scripts/pipeline/add-accents.ts",
+    "harvest:sr-ru-lexicon": "node scripts/pipeline/harvest-sr-ru-lexicon-from-cards.ts",
+    "normalize:alphabet": "node scripts/pipeline/normalize-card-alphabet.ts",
+    "export:ankii": "node scripts/pipeline/export-ankii-cards.ts",
+    "export:apkg": "node scripts/pipeline/export-anki-package.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "unbzip2-stream": "^1.4.3"
+  }
+}

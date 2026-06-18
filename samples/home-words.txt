@@ -1,0 +1,66 @@
+# Fixed word-list sample for a home/household deck.
+# One item per line is recommended.
+# Use "word :: pos=...; sense=...; prefer=...; avoid=..." for ambiguous words.
+
+kuća
+stan
+krevet
+sto
+pisaći sto
+igračke
+orman
+stolica
+kauč
+dvosed :: pos=noun; synonym to kauč; sense=furniture; prefer=kauč, sofa, nameštaj, dnevna soba, sedenje, uživanje, odmor; avoid=avion, pilot, kabina, miraž, f/a, jednosed, kajak, olimpijski
+televizor
+lavabo
+umivaonik
+veš mašina
+ve-ce šolja
+tuš
+sobe
+prostorije
+dnevna soba
+spavaća soba
+kupatilo
+toalet
+kuhinja
+luster
+plafon
+polica
+polica sa knjigama
+slika
+fotografija
+zid
+kompjuter
+računar
+laptop
+prozor
+zavese
+tepih
+biljka
+cveće
+vaza
+stočić
+jastuk
+parket
+pod
+novine
+naočare
+knjige
+levo
+desno
+pravo :: pos=adverb; straight ahead / прямо; not noun law/right
+sredina
+ugao
+fotelja
+ogledalo
+četka
+četkica za zube
+četka za wc šolju
+kanta za veš
+kanta za smeće
+sunđer
+kada
+wc papir
+otirač
