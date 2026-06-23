@@ -2,9 +2,9 @@
 
 Task Name: Rewrite Setup In C#
 Task Branch: feature/rewrite-setup-csharp
-Stage: 1-planning
-Current Step: -
-Updated At: 2026-06-23 09:10 Europe/Belgrade
+Stage: 2-pr-loop
+Current Step: STEP-001
+Updated At: 2026-06-23 09:17 Europe/Belgrade
 
 ## Task
 
@@ -43,7 +43,7 @@ Explicit Non-Goals:
 
 ### STEP-001 Capture setup contracts
 
-State: todo
+State: in_progress
 Branch: feature/rewrite-setup-csharp-step-001-capture-setup-contracts
 PR: -
 
@@ -231,3 +231,5 @@ Expected Verification:
 - 2026-06-23 09:03 Europe/Belgrade - Created initial state file.
 - 2026-06-23 09:04 Europe/Belgrade - Recorded setup rewrite requirements.
 - 2026-06-23 09:10 Europe/Belgrade - Moved workflow to planning and recorded PR-sized steps.
+
+- 2026-06-23 09:17 Europe/Belgrade - Started STEP-001.
