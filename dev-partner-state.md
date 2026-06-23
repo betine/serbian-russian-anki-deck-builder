@@ -4,7 +4,7 @@ Task Name: Rewrite Setup In C#
 Task Branch: feature/rewrite-setup-csharp
 Stage: 2-pr-loop
 Current Step: STEP-002
-Updated At: 2026-06-23 10:51 Europe/Belgrade
+Updated At: 2026-06-23 11:01 Europe/Belgrade
 
 ## Task
 
@@ -61,9 +61,9 @@ Expected Verification:
 
 ### STEP-002 Add .NET setup shell
 
-State: in_progress
+State: in_review
 Branch: feature/rewrite-setup-csharp-step-002-add-dotnet-setup-shell
-PR: -
+PR: https://github.com/betine/serbian-russian-anki-deck-builder/pull/3
 
 Add the .NET 10 solution/project structure for setup tooling without changing active npm setup behavior. Include shared infrastructure for command dispatch, argument parsing, JSONL streaming, deterministic writing, path handling, progress logging, bounded parallelism, and test scaffolding.
 
@@ -239,3 +239,5 @@ Expected Verification:
 - 2026-06-23 10:13 Europe/Belgrade - Squash-merged STEP-001.
 
 - 2026-06-23 10:51 Europe/Belgrade - Started STEP-002.
+
+- 2026-06-23 11:01 Europe/Belgrade - Opened PR for STEP-002.
