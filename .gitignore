@@ -1,8 +1,11 @@
 .idea/
+.vs/
 node_modules/
 tmp/
 backups/
 runs/
+bin/
+obj/
 
 # Local third-party raw data. Recreate it with npm run setup; do not commit it.
 raw/
