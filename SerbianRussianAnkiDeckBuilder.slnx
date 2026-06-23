@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SerbianRussianAnki.Setup/SerbianRussianAnki.Setup.csproj" />
+  </Folder>
+</Solution>

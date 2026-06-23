@@ -3,8 +3,8 @@
 Task Name: Rewrite Setup In C#
 Task Branch: feature/rewrite-setup-csharp
 Stage: 2-pr-loop
-Current Step: -
-Updated At: 2026-06-23 10:13 Europe/Belgrade
+Current Step: STEP-002
+Updated At: 2026-06-23 10:51 Europe/Belgrade
 
 ## Task
 
@@ -61,7 +61,7 @@ Expected Verification:
 
 ### STEP-002 Add .NET setup shell
 
-State: todo
+State: in_progress
 Branch: feature/rewrite-setup-csharp-step-002-add-dotnet-setup-shell
 PR: -
 
@@ -237,3 +237,5 @@ Expected Verification:
 - 2026-06-23 09:23 Europe/Belgrade - Opened PR for STEP-001.
 
 - 2026-06-23 10:13 Europe/Belgrade - Squash-merged STEP-001.
+
+- 2026-06-23 10:51 Europe/Belgrade - Started STEP-002.
