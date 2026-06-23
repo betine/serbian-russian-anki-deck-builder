@@ -3,8 +3,8 @@
 Task Name: Rewrite Setup In C#
 Task Branch: feature/rewrite-setup-csharp
 Stage: 2-pr-loop
-Current Step: STEP-001
-Updated At: 2026-06-23 09:23 Europe/Belgrade
+Current Step: -
+Updated At: 2026-06-23 10:13 Europe/Belgrade
 
 ## Task
 
@@ -43,7 +43,7 @@ Explicit Non-Goals:
 
 ### STEP-001 Capture setup contracts
 
-State: in_review
+State: done
 Branch: feature/rewrite-setup-csharp-step-001-capture-setup-contracts
 PR: https://github.com/betine/serbian-russian-anki-deck-builder/pull/2
 
@@ -235,3 +235,5 @@ Expected Verification:
 - 2026-06-23 09:17 Europe/Belgrade - Started STEP-001.
 
 - 2026-06-23 09:23 Europe/Belgrade - Opened PR for STEP-001.
+
+- 2026-06-23 10:13 Europe/Belgrade - Squash-merged STEP-001.
